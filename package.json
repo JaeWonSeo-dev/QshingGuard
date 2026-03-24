@@ -1,0 +1,16 @@
+{
+  "name": "qshing-blockchain",
+  "version": "1.0.0",
+  "description": "블록체인 기반 QR 코드 피싱(큐싱) 방지 시스템 - Portfolio Project",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0",
+    "serve": "^14.2.5"
+  }
+}
