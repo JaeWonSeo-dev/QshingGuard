@@ -10,7 +10,6 @@ QR코드 스캔 시 URL을 블록체인 스마트컨트랙트로 검증.
 Android SDK: C:\Users\wonsu\Android\Sdk
 JDK 17: C:\Program Files\Microsoft\jdk-17.0.18.8-hotspot
 ngrok 실행파일: C:\ngrok\ngrok.exe
-ngrok auth token: 2bvy4d3dMj4novCpefwlOR2qJ3y_6aixtB7HipEx8125NUfw4
 PC 로컬 IP: 172.30.1.30
 
 === 기술 스택 ===
