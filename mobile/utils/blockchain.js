@@ -48,16 +48,15 @@ async function rpcCall(method, params = []) {
 // ─────────────────────────────────────────
 
 /**
- * keccak256 함수 셀렉터 (4바이트)
- * verifyURL(string)  → 0x27f0a8a4
- * getURLHash(string) → 0xc1cd2df9
- * totalRegistered()  → 0x3ca3d5c1
- * (미리 계산된 값 — Solidity keccak256 기준)
+ * Solidity function selectors (4 bytes)
+ * verifyURL(string)  → 0x28c99a47
+ * getURLHash(string) → 0x9748f3b1
+ * totalRegistered()  → 0x927416c0
  */
 const SELECTORS = {
-  verifyURL:        '0x27f0a8a4',
-  getURLHash:       '0xc1cd2df9',
-  totalRegistered:  '0x3ca3d5c1',
+  verifyURL:        '0x28c99a47',
+  getURLHash:       '0x9748f3b1',
+  totalRegistered:  '0x927416c0',
 };
 
 /** 문자열을 ABI 인코딩 (dynamic type) */

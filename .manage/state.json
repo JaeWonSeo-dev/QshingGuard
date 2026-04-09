@@ -1,0 +1,23 @@
+﻿{
+    "processes":  {
+                      "hardhat":  {
+                                      "pid":  22940,
+                                      "stdout":  "C:\\Sjw_dev\\Coding\\Qshing_Blockchain\\.manage\\logs\\hardhat.out.log",
+                                      "stderr":  "C:\\Sjw_dev\\Coding\\Qshing_Blockchain\\.manage\\logs\\hardhat.err.log",
+                                      "startedAt":  "2026-04-09T11:26:28.3608659+09:00"
+                                  },
+                      "web":  {
+                                  "pid":  18244,
+                                  "stdout":  "C:\\Sjw_dev\\Coding\\Qshing_Blockchain\\.manage\\logs\\web.out.log",
+                                  "stderr":  "C:\\Sjw_dev\\Coding\\Qshing_Blockchain\\.manage\\logs\\web.err.log",
+                                  "startedAt":  "2026-04-09T11:26:33.8001998+09:00"
+                              },
+                      "ngrok":  {
+                                    "pid":  19740,
+                                    "stdout":  "C:\\Sjw_dev\\Coding\\Qshing_Blockchain\\.manage\\logs\\ngrok.out.log",
+                                    "stderr":  "C:\\Sjw_dev\\Coding\\Qshing_Blockchain\\.manage\\logs\\ngrok.err.log",
+                                    "startedAt":  "2026-04-09T11:26:34.8734764+09:00"
+                                }
+                  },
+    "ngrokUrl":  "https://4aa4-121-171-221-120.ngrok-free.app"
+}
