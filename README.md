@@ -86,7 +86,38 @@ cd ..
 
 ## Running the Project
 
-아래 4개 단계를 순서대로 실행하세요.
+### One-command launcher (Windows)
+
+프로젝트 루트에서 아래처럼 실행하면 주요 절차를 한 번에 시작할 수 있습니다.
+
+```powershell
+.\manage
+```
+
+또는:
+
+```powershell
+.\manage up
+```
+
+기본 동작:
+
+- Hardhat 노드 창 실행
+- RPC 준비 대기
+- 컨트랙트 자동 배포
+- 관리자 웹 서버 창 실행
+- Expo 모바일 개발 서버 창 실행
+
+추가 명령:
+
+- `./manage infra` : Hardhat 노드 + 배포 + 웹 서버
+- `./manage mobile` : Expo만 실행
+- `./manage ngrok` : ngrok으로 8545 포트 공개
+- `./manage deploy` : 배포만 실행
+
+> PowerShell에서 `./manage`가 바로 안 되면 `./manage.cmd` 또는 `powershell -ExecutionPolicy Bypass -File .\manage.ps1` 를 사용하세요.
+
+아래 4개 단계를 수동으로 실행해도 됩니다.
 
 ### 1) Hardhat 노드 실행
 
